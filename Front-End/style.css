@@ -1,0 +1,126 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+    margin: 2rem auto;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.hidden {
+    display: none;
+}
+
+#login-message, #secret-message {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 1.8rem;
+    position: relative;           
+}
+
+nav {
+    background-color: #333;
+    padding: 1rem 2rem;
+    text-align: right;            
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-bottom-left-radius: 8px; 
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+article {
+    text-align: center;
+    padding: 3rem 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin: 20px 0;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1.8rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        margin: 1rem auto;
+    }
+    
+    nav {
+        position: static;
+        text-align: center;
+        border-radius: 0;
+        padding: 1rem;
+    }
+    
+    nav a {
+        margin: 0 15px;
+    }
+}
